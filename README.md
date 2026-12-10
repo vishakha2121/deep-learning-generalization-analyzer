@@ -229,3 +229,7 @@ cd backend
 python -m venv venv
 # Activate: Windows: venv\Scripts\activate | Mac/Linux: source venv/bin/activate
 pip install -r requirements.txt
+
+
+cd frontend
+npm install
